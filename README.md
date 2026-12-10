@@ -1,4 +1,12 @@
-# BallotBox — on-chain polls on Gno.land
+# 🗳️ BallotBox — on-chain polls on Gno.land
+
+> **Polls the tavern can trust, because nobody can vote twice.**
+
+**🔴 Live now on the Onyx testnet:**
+https://onyx.testnets.gno.land/r/g1cyauqdt983xpgjeg3hjxrc957dpwc9y4e80zl7/ballotbox
+· Code: https://github.com/12Linli/ballotbox
+· Built for the [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern)
+
 
 BallotBox is a small, complete **realm** (smart contract) for the
 Gnome Tavern Hackathon on DoraHacks. It is a public poll board that
@@ -83,6 +91,24 @@ and a realm of this size needs roughly 20M+ gas, so ask for 40M.
 - Browse it: https://onyx.testnets.gno.land/r/g1cyauqdt983xpgjeg3hjxrc957dpwc9y4e80zl7/ballotbox
 - Deploy tx: `hjtUyh3raF2TgLb9oxwAEDlUK+tTEBrZee55YTQV1po=` (block 1750502)
 - A demo poll ("Best night to visit the tavern?") is open with its first vote cast.
+
+
+## Why BallotBox
+
+- **Finished, not a mockup** — deployed, activated, and seeded with a live
+  poll on Onyx; anyone can open the link and read real chain state.
+- **Rules in code** — one-address-one-vote, creator-only management, and
+  frozen results are enforced by the realm itself, not by a server admin.
+- **Zero infrastructure** — no backend, no database, no hosted frontend.
+  `Render` draws the board and live result bars straight from chain state.
+- **Fully tested** — 7 unit tests cover the full flow and every rule
+  (double votes panic; non-creators cannot add options or close).
+
+## Roadmap
+
+- Optional poll deadlines (auto-close at a block height)
+- Multiple polls per board view with pagination in `Render`
+- A `ballotbox/v2` with per-poll voter receipts
 
 ## Status
 
