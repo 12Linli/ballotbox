@@ -77,11 +77,19 @@ gnokey maketx addpkg <you> \
 Notes learned from the testnet: fees must be denominated in `ugnot`,
 and a realm of this size needs roughly 20M+ gas, so ask for 40M.
 
+## Live deployment (Onyx testnet, chain onyx-1)
+
+- Realm: `gno.land/r/g1cyauqdt983xpgjeg3hjxrc957dpwc9y4e80zl7/ballotbox`
+- Browse it: https://onyx.testnets.gno.land/r/g1cyauqdt983xpgjeg3hjxrc957dpwc9y4e80zl7/ballotbox
+- Deploy tx: `hjtUyh3raF2TgLb9oxwAEDlUK+tTEBrZee55YTQV1po=` (block 1750502)
+- A demo poll ("Best night to visit the tavern?") is open with its first vote cast.
+
 ## Status
 
 - [x] Realm written, `gno lint` clean
 - [x] All 7 unit tests green (Gno v1.8.1)
-- [ ] Testnet deployment (needs a faucet drip — the Onyx faucet is hCaptcha-gated)
+- [x] Testnet deployment — live on Onyx (2026-12-10)
+- [x] Demo poll seeded on-chain (poll #0, 3 options, first vote cast)
 - [ ] Demo video (script in `DEMO.md`)
 
 Built for the [Gnome Tavern Hackathon](https://dorahacks.io/hackathon/gnome-tavern)
